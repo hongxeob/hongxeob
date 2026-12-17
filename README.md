@@ -1,15 +1,17 @@
 
 <div align=center>
-	<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Just%20Do%20It!&fontSize=90" />	
+	<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Just%20Do%20It!&fontSize=90" />
 </div>
 <div align=center>
-	
+
 ### 🙋🏽‍♂️ About Me!
-	
+
 ---
- ✓ 안녕하세요. `직감이 아닌 데이터`를 기반으로 접근하고 협업하는 개발자 이홍섭 입니다.<br>
- ✓ `단 한명에게라도 이로울 수 있는 서비스`를 만들기위해 노력하고 있습니다.<br>
- ✓ 시스템에서 발생하는 `Latency`를 극도로 낮추기 위하여 항상 연구하고 정진합니다.<br>
+ ✓ Hi, I'm Hongseop Lee, a backend engineer who approaches problems with `data, not intuition`.<br>
+ ✓ I build services that help even `one single user`.<br>
+ ✓ I constantly research ways to push system `latency` as low as possible.<br>
+ ✓ Recently: search & display servers for a fashion commerce platform (1.8M MAU), Kafka pipeline optimisation, and a shared AI coding harness for my team.<br>
+ ✓ Based in Seoul, South Korea · Open to worldwide remote roles and relocation.<br>
 </div>
 <div align="center">
 <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=Conda-Forge&logoColor=white" />
@@ -18,15 +20,14 @@
 <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=Spring&logoColor=white" />
 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white" />
- <img src="https://img.shields.io/badge/postgresql-4169E1?style=flat-square&logo=postgresql&logoColor=white"/></a>      <!-- PostgreSQL -->
+ <img src="https://img.shields.io/badge/postgresql-4169E1?style=flat-square&logo=postgresql&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=Hibernate&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/></a> &nbsp </p>
 <br>
 <br>
 <div align='center'> 📧 : hongggg66772291@gmail.com</div>
-<!-- <div align='center'> 📓 : <a href="https://me2.kr/ciBBS">Routine Planner</a></div>
-<div align='center'> 🎞️ : <a href="https://velog.io/@hongxeob/series/%ED%9A%8C%EA%B3%A0">Memoirs</a></div> -->
+<div align='center'> 📓 : <a href="https://hongseob.tistory.com">Tech Blog</a> · <a href="https://www.linkedin.com/in/hongseob">LinkedIn</a></div>
 <br>
-  
+
 </div>
 </p>
