@@ -13,15 +13,12 @@ Based in Seoul, South Korea. Open to worldwide remote roles and relocation.
 _Mediquitous runs NUGU, a Japanese cross-border fashion commerce platform with 1.8M MAU. I owned the search and display (product listing) servers, which handle most of the web and app traffic for product and curation queries._
 
 1. Single `pg_notify` listener replaced with Debezium + Kafka CDC and a Redis buffer, making indexing recoverable with offset-based reprocessing instead of silently losing updates ([write-up](https://medium.com/@hongseop/our-search-index-was-losing-updates-quietly-60e75e1f5813))
+   - Buffer throughput 12K to 60K per minute, 4.3M backlog cleared; peak queue backlog 11,980 to 0, data node CPU peak 74.2% to 37.7%
 2. Product list query from 4-5 s to 40-50 ms (p95/p99) by redesigning the read model on OpenSearch: multilingual subfields, tiered scoring, nested documents
 3. Display server search response from up to 7 s to 20-30 ms by replacing wildcard queries with morphological mapping and per-type queries
 4. Display APIs redesigned by purpose: list first-page load from up to 12,000 ms to 300 ms
 5. Legacy search stack (Go, Python, Elasticsearch) unified into Kotlin and OpenSearch, saving KRW 7-8M (about USD 5.5K) per year
-6. Change-event buffer throughput from 12K to 60K per minute, with a 4.3M entry backlog cleared
-7. Queue contention cleared: peak product index buffer backlog from 11,980 to 0, and data node CPU peak from 74.2% to 37.7%
-8. Kafka consumption throughput 2.3x with a batch listener
-9. Bottlenecks located with Tempo distributed tracing: RDS segment latency from 200-300 ms down to 40-60 ms
-10. Shared AI development harness for the team (a Claude Code plugin that standardizes sprint orchestration, code review, and PR conventions)
+6. Shared AI development harness for the team (a Claude Code plugin that standardizes sprint orchestration, code review, and PR conventions)
 
 #### Backend Engineer at Wemeet Mobility (Platform Team)
 
@@ -30,8 +27,6 @@ _Wemeet Mobility runs "Jeju Today", a same-day delivery service on Jeju Island, 
 1. Inventory transfer response time from 950 ms to 96 ms (90% faster) with domain events
 2. Kakao Mobility API bulk processing: 46% faster on average with 92% fewer queries
 3. Node.js to Kotlin + Spring Boot MSA migration, with a DDD based redesign of the order service layer
-4. Concurrency integrity with Redis distributed locks (barcode scan inbound and outbound, schedulers on several servers)
-5. Kafka delivery-status event system with idempotent real-time notifications (Envelope pattern)
 
 ---
 
