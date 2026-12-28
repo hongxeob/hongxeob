@@ -12,7 +12,7 @@ Based in Seoul, South Korea. Open to worldwide remote roles and relocation.
 
 _Mediquitous runs NUGU, a Japanese cross-border fashion commerce platform with 1.8M MAU. I owned the search and display (product listing) servers, which handle most of the web and app traffic for product and curation queries._
 
-1. Single `pg_notify` listener replaced with Debezium + Kafka CDC and a Redis buffer, making indexing recoverable with offset-based reprocessing instead of silently losing updates
+1. Single `pg_notify` listener replaced with Debezium + Kafka CDC and a Redis buffer, making indexing recoverable with offset-based reprocessing instead of silently losing updates ([write-up](https://medium.com/@hongseop/our-search-index-was-losing-updates-quietly-60e75e1f5813))
 2. Product list query from 4-5 s to 40-50 ms (p95/p99) by redesigning the read model on OpenSearch: multilingual subfields, tiered scoring, nested documents
 3. Display server search response from up to 7 s to 20-30 ms by replacing wildcard queries with morphological mapping and per-type queries
 4. Display APIs redesigned by purpose: list first-page load from up to 12,000 ms to 300 ms
@@ -54,6 +54,7 @@ Tempo, CloudWatch, Claude Code, Codex, Gemini CLI
 ### Writing
 
 - [Medium](https://medium.com/@hongseop) (English): search and indexing case studies
+  - [Our Search Index Was Losing Updates Quietly](https://medium.com/@hongseop/our-search-index-was-losing-updates-quietly-60e75e1f5813)
 - [Tech Blog](https://hongseob.tistory.com) (Korean): notes on Spring, JPA, Kotlin, and troubleshooting from work
 
 ---
