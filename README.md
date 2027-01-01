@@ -50,6 +50,8 @@ Tempo, CloudWatch, Claude Code, Codex, Gemini CLI
 
 - [Medium](https://medium.com/@hongseop) (English): search and indexing case studies
   - [Our Search Index Was Losing Updates Quietly](https://medium.com/@hongseop/our-search-index-was-losing-updates-quietly-60e75e1f5813)
+  - [Our Product List Took 5 Seconds. The Problem Was Not the Query.](https://medium.com/@hongseop/our-product-list-took-5-seconds-the-problem-was-not-the-query-67863c2252af)
+  - [A Small N+1 Detector for Spring Boot, Built with AOP](https://medium.com/@hongseop/a-small-n-1-detector-for-spring-boot-built-with-aop-bca6ebbc00d2)
 - [Tech Blog](https://hongseob.tistory.com) (Korean): notes on Spring, JPA, Kotlin, and troubleshooting from work
 
 ---
